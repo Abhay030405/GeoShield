@@ -1,0 +1,24 @@
+# Landslide Detection Server Requirements
+
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python==4.8.1.78
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Detectron2 (install separately)
+# Installation instructions:
+# For CPU: pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cpu/torch2.0/index.html
+# For CUDA 11.8: pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cu118/torch2.0/index.html
+# Or from source: pip install 'git+https://github.com/facebookresearch/detectron2.git'
+
+# Utilities
+python-dotenv==1.0.0
